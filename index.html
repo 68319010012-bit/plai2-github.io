@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium IT Shop - Mega Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-main">
+        <div class="logo">
+            <h2><i class="fas fa-laptop-code"></i> IT<span>Shop</span></h2>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" placeholder="ค้นหาสินค้าที่ต้องการ...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="user-actions">
+            <a href="#" class="action-btn"><i class="far fa-user"></i> <span>บัญชี</span></a>
+            <a href="#" class="action-btn cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">3</span>
+            </a>
+        </div>
+    </div>
+
+    <nav class="nav-bar">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <ul class="menu">
+            <li><a href="#" class="menu-item active">หน้าแรก</a></li>
+
+            <li class="mega-menu">
+                <a href="#" class="menu-item">หมวดหมู่สินค้า <i class="fas fa-chevron-down arrow-icon"></i></a>
+
+                <div class="mega-content">
+                    <div class="mega-grid">
+                        <div class="column">
+                            <h3><i class="fas fa-desktop"></i> คอมพิวเตอร์</h3>
+                            <ul>
+                                <li><a href="#">Desktop PC แบรนด์</a></li>
+                                <li><a href="#">Gaming PC จัดสเปก</a></li>
+                                <li><a href="#">Mini PC / NUC</a></li>
+                                <li><a href="#">Workstation ระดับโปร</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="column">
+                            <h3><i class="fas fa-laptop"></i> โน้ตบุ๊ก</h3>
+                            <ul>
+                                <li><a href="#">Gaming Notebook</a></li>
+                                <li><a href="#">Thin & Light บางเบา</a></li>
+                                <li><a href="#">Business Notebook</a></li>
+                                <li><a href="#">MacBook / iPad</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="column">
+                            <h3><i class="fas fa-wifi"></i> อุปกรณ์เครือข่าย</h3>
+                            <ul>
+                                <li><a href="#">Wi-Fi 7 / 6E Router</a></li>
+                                <li><a href="#">Mesh Wi-Fi System</a></li>
+                                <li><a href="#">PoE Switch</a></li>
+                                <li><a href="#">Access Point</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="column">
+                            <h3><i class="fas fa-keyboard"></i> อุปกรณ์เสริม</h3>
+                            <ul>
+                                <li><a href="#">Mechanical Keyboard</a></li>
+                                <li><a href="#">Gaming Mouse</a></li>
+                                <li><a href="#">Wireless Headset</a></li>
+                                <li><a href="#">Streaming Webcam</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="promo-card">
+                            <div class="promo-badge">HOT</div>
+                            <img src="https://picsum.photos/300/180" alt="Promotion">
+                            <div class="promo-info">
+                                <h4>Mid-Year Sale!</h4>
+                                <p>อุปกรณ์เกมมิ่งเกียร์ ลดสูงสุด 50%</p>
+                                <a href="#" class="promo-btn">ดูสินค้าทั้งหมด</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li><a href="#" class="menu-item">โปรโมชั่นฮอต</a></li>
+            <li><a href="#" class="menu-item">บทความ/รีวิว</a></li>
+            <li><a href="#" class="menu-item">วิธีสั่งซื้อ</a></li>
+            <li><a href="#" class="menu-item">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+</header>
+
+</body>
+</html>
